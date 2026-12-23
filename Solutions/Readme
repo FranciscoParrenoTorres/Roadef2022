@@ -14,7 +14,8 @@ Files in the folder of each instance:
 N is the version of the algorithm: 17 (final algorithm), 117 (4 times its running time)
 or 217 (8 times its running time). Some folders also have logs (salida*).
 
-BestSolutions.xlsx      Costs for the 45 instances of GlobalSolutions
+BestSolutions_old.xlsx  Old table of costs for the 45 instances of GlobalSolutions. Some values
+                        come from earlier runs and do not match the solutions stored here
 MejoraIntercambio.xlsx  Detailed results of our experiments
 
 The cost of each solution stored here is the one in its reportN.csv file.
