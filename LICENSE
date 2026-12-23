@@ -1,6 +1,9 @@
 Roadef2022 - Source code and solutions of Team S46 for the ROADEF/EURO
 Challenge 2022
-Copyright (c) 2025-2026 Team S46
+Copyright (c) 2025-2026 the authors (Team S46):
+  Francisco Parreño <francisco.parreno@uclm.es>
+  Maria Teresa Alonso
+  Ramon Alvarez-Valdes
 https://github.com/FranciscoParrenoTorres/Roadef2022
 
 This work is licensed under the Creative Commons
@@ -11,8 +14,8 @@ In short (this summary does not replace the license text below):
 
   - NO COMMERCIAL USE. You may use, copy, share and modify this work only
     for noncommercial purposes.
-  - ATTRIBUTION. You must credit Team S46, link to the repository above and
-    to this license, and say whether you made changes.
+  - ATTRIBUTION. You must credit the authors above, link to the repository
+    and to this license, and say whether you made changes.
   - DERIVATIVE WORKS. If you share a work derived from this one, you must
     say that it is based on it and distribute it under this same license, so
     it cannot be used commercially either.
