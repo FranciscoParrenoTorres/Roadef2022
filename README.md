@@ -148,4 +148,10 @@ It writes `reportN.csv`, with the transportation cost, the inventory cost and th
 
 ## License
 
-[GNU General Public License v3.0](LICENSE). CPLEX and the checker have their own licenses.
+**Commercial use is not allowed.** This work is under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](LICENSE) license (CC BY-NC-SA 4.0):
+
+- You may use, share and modify it only for noncommercial purposes.
+- You must credit Team S46, link to this repository and to the license, and say whether you made changes.
+- If you share a derivative work, you must say that it is based on this one and use this same license, so it cannot be used commercially either.
+
+`bouknap.c`, by David Pisinger, has its own terms: academic, non-commercial purposes only. The instances belong to the organizers of the challenge. CPLEX and the checker have their own licenses.
