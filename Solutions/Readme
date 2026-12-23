@@ -1,2 +1,21 @@
-In this folder we uploaded the best global solutions
+Instances of sets C and X of the ROADEF/EURO Challenge 2022, with the solutions of Team S46.
 
+instanciasC/      50 instances of set C
+instanciasX/      105 instances of set X
+GlobalSolutions/  The best global solutions: a copy of the folders of 45 of those
+                  instances (16 of set C and 29 of set X)
+
+Files in the folder of each instance:
+
+  input_items.csv, input_trucks.csv, input_parameters.csv    The instance
+  output_itemsN.csv, output_stacksN.csv, output_trucksN.csv  Our solution with -Tipo N
+  reportN.csv                                                Its cost, given by the official checker
+
+N is the version of the algorithm: 17 (final algorithm), 117 (4 times its running time)
+or 217 (8 times its running time). Some folders also have logs (salida*).
+
+BestSolutions.xlsx      Costs for the 45 instances of GlobalSolutions
+MejoraIntercambio.xlsx  Detailed results of our experiments
+
+The cost of each solution stored here is the one in its reportN.csv file.
+See the README in the main folder to compile and run the program.
